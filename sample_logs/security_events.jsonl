@@ -1,0 +1,16 @@
+{"timestamp":"2026-12-15T09:00:01Z","event_type":"auth_failure","src_ip":"192.0.2.45","user":"analyst","hostname":"WIN-CLIENT01","message":"Login failed"}
+{"timestamp":"2026-12-15T09:00:15Z","event_type":"auth_failure","src_ip":"192.0.2.45","user":"admin","hostname":"WIN-CLIENT01","message":"Login failed"}
+{"timestamp":"2026-12-15T09:00:29Z","event_type":"auth_failure","src_ip":"192.0.2.45","user":"administrator","hostname":"WIN-CLIENT01","message":"Login failed"}
+{"timestamp":"2026-12-15T09:00:45Z","event_type":"auth_failure","src_ip":"192.0.2.45","user":"root","hostname":"WIN-CLIENT01","message":"Login failed"}
+{"timestamp":"2026-12-15T09:01:03Z","event_type":"auth_failure","src_ip":"192.0.2.45","user":"guest","hostname":"WIN-CLIENT01","message":"Login failed"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":21,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":22,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":23,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":25,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":53,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":80,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":443,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:02:00Z","event_type":"connection_attempt","src_ip":"192.0.2.90","dest_ip":"192.0.2.10","dest_port":445,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:04:00Z","event_type":"outbound_transfer","src_ip":"192.0.2.22","dest_ip":"198.51.100.20","bytes_out":7200000,"hostname":"UBUNTU-SERVER"}
+{"timestamp":"2026-12-15T09:05:00Z","event_type":"process_start","src_ip":"192.0.2.22","hostname":"WIN-CLIENT02","process":"powershell-encoded","message":"Synthetic encoded PowerShell indicator"}
+{"timestamp":"2026-12-15T09:06:00Z","event_type":"alert","src_ip":"192.0.2.22","dest_ip":"203.0.113.66","hostname":"WIN-CLIENT02","signature":"Training IOC match"}

@@ -1,0 +1,12 @@
+Command:
+python src/soc_analyzer.py --input sample_logs/security_events.jsonl --output reports
+
+Events analyzed: 16
+Incidents found: 5
+[CRITICAL] THREAT_INTEL_MATCH: Local training IOC match
+[HIGH] SUSPICIOUS_PROCESS: Suspicious process indicator
+[HIGH] BRUTE_FORCE: Repeated authentication failures
+[HIGH] HIGH_OUTBOUND_VOLUME: Unusually high outbound data volume
+[MEDIUM] PORT_SCAN: Possible port scanning
+Reports saved: reports/
+Process exit code: 0

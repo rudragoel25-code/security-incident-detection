@@ -1,0 +1,12 @@
+Command:
+python -m unittest discover -s tests -v
+
+test_brute_force ... ok
+test_ioc ... ok
+test_outbound ... ok
+test_port_scan ... ok
+test_process ... ok
+
+Ran 5 tests in 0.001s
+OK
+Process exit code: 0

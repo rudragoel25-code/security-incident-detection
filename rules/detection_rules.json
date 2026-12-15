@@ -1,0 +1,6 @@
+{
+  "brute_force_threshold": 5,
+  "port_scan_unique_ports": 8,
+  "outbound_bytes_threshold": 5000000,
+  "note": "Starter training thresholds; tune for your lab."
+}

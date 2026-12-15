@@ -1,0 +1,50 @@
+{
+  "project": "Security Incident Detection and Analysis",
+  "dataset_type": "synthetic_training_data",
+  "events_analyzed": 16,
+  "incident_count": 5,
+  "severity_summary": {
+    "CRITICAL": 1,
+    "HIGH": 3,
+    "MEDIUM": 1,
+    "LOW": 0
+  },
+  "findings": [
+    {
+      "id": "THREAT_INTEL_MATCH",
+      "title": "Local training IOC match",
+      "severity": "CRITICAL",
+      "event_count": 1,
+      "analyst_action": "Validate against trusted current intelligence and correlate related logs."
+    },
+    {
+      "id": "SUSPICIOUS_PROCESS",
+      "title": "Suspicious process indicator",
+      "severity": "HIGH",
+      "event_count": 1,
+      "analyst_action": "Review process path, signer, parent process, and user."
+    },
+    {
+      "id": "BRUTE_FORCE",
+      "title": "Repeated authentication failures",
+      "severity": "HIGH",
+      "event_count": 5,
+      "analyst_action": "Review targeted accounts and any subsequent successful logins."
+    },
+    {
+      "id": "HIGH_OUTBOUND_VOLUME",
+      "title": "Unusually high outbound data volume",
+      "severity": "HIGH",
+      "event_count": 1,
+      "analyst_action": "Check destination, protocol, user, and expected transfer volume."
+    },
+    {
+      "id": "PORT_SCAN",
+      "title": "Possible port scanning",
+      "severity": "MEDIUM",
+      "event_count": 8,
+      "analyst_action": "Confirm whether the source is an approved scanner and correlate firewall/IDS logs."
+    }
+  ],
+  "analyst_note": "Sample output from a synthetic lab dataset. Findings require human validation and are not proof of compromise."
+}
